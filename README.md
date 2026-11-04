@@ -4,6 +4,7 @@
 ### **Software Engineer | Full-Stack Developer | UI/UX Enthusiast**
 
 <p align="center">
+  <a href="https://zidzaky-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-zidzaky--portfolio.vercel.app-651C24?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
   <a href="https://linkedin.com/in/zidan-zaky"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:zzidanirfan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/zid.zaky"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -21,6 +22,7 @@
 
 Lulusan **S1 Rekayasa Perangkat Lunak** dari **Telkom University Surabaya** (**IPK: 3.96 / 4.00**) dengan dedikasi tinggi dalam merancang, membangun, dan menguji sistem aplikasi web modern, enterprise ERP, antarmuka UI/UX, aplikasi mobile lintas platform, serta gim interaktif.
 
+- 🌐 **Website Portofolio:** [zidzaky-portfolio.vercel.app](https://zidzaky-portfolio.vercel.app/)
 - 🎓 **Pendidikan:** S1 Rekayasa Perangkat Lunak, Telkom University Surabaya (**IPK 3.96 / 4.00**)
 - 💼 **Pengalaman Industri:** Fullstack Developer Intern di **PT Mega Superfood Nusantara** (Pengembangan sistem Chain ERP, backend, frontend, UI/UX, & analisis kebutuhan sistem)
 - 👨‍🏫 **Pengalaman Akademik:** Asisten Praktikum & Asisten Dosen selama **3+ tahun berturut-turut** (Basis Data, Algoritma Pemrograman, Struktur Data, Pemrograman Web, serta Implementasi & Pengujian Perangkat Lunak)
@@ -84,6 +86,7 @@ Lulusan **S1 Rekayasa Perangkat Lunak** dari **Telkom University Surabaya** (**I
 
 | Proyek | Kategori / Tech Stack | Deskripsi | Link Demo & Repo |
 | :--- | :--- | :--- | :---: |
+| ⚡ **Personal Portfolio Website** | `Next.js 14` `TypeScript` `Tailwind` `i18n` | Website personal branding & portofolio produksi bilingual (EN/ID) dengan deteksi geolokasi otomatis dan editorial visual design. | [🌐 Live Demo](https://zidzaky-portfolio.vercel.app/) • [GitHub](https://github.com/ZidZaky/MyPortofolio) |
 | 🏢 **Chain ERP** | `Full-Stack` `ERP` `REST API` | Sistem Enterprise Resource Planning terintegrasi untuk supply chain, inventory, dan analisis operasional perusahaan. | [GitHub](https://github.com/ZidZaky) |
 | 📸 **PhotoBooth — PhotoRek** | `Next.js` `UI/UX` `Vercel` | Aplikasi web foto booth interaktif dengan custom framing, upload capture, dan responsive cloud preview. | [🌐 Live Demo](https://photobooth-photorek.vercel.app/) • [GitHub](https://github.com/ZidZaky/PhotoBooth-PhotoRek) |
 | 🗺️ **TourAtur — Travel App** | `Web App` `Modern UI/UX` | Platform perencanaan perjalanan & wisata interaktif dengan pengalaman pengguna yang intuitif. | [🌐 Live Demo](https://touratur-app.vercel.app/) • [GitHub](https://github.com/ZidZaky) |
@@ -97,8 +100,8 @@ Lulusan **S1 Rekayasa Perangkat Lunak** dari **Telkom University Surabaya** (**I
 
 <div align="center">
   <a href="https://github.com/ZidZaky">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ZidZaky&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10" alt="ZidZaky GitHub Stats" />
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZidZaky&layout=compact&theme=tokyonight&border_radius=10" alt="ZidZaky Top Languages" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ZidZaky&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10" alt="ZidZaky GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ZidZaky&layout=compact&theme=tokyonight&border_radius=10" alt="ZidZaky Top Languages" />
   </a>
 </div>
 
@@ -111,6 +114,7 @@ Lulusan **S1 Rekayasa Perangkat Lunak** dari **Telkom University Surabaya** (**I
 ## 📬 Hubungi & Terhubung dengan Saya
 
 <p align="left">
+  🌐 <strong>Website:</strong> <a href="https://zidzaky-portfolio.vercel.app/">zidzaky-portfolio.vercel.app</a><br/>
   💼 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/zidan-zaky">linkedin.com/in/zidan-zaky</a><br/>
   ✉️ <strong>Email:</strong> <a href="mailto:zzidanirfan@gmail.com">zzidanirfan@gmail.com</a><br/>
   💬 <strong>WhatsApp:</strong> <a href="https://wa.me/6288989694349">+62 889-8969-4349</a><br/>
@@ -122,4 +126,3 @@ Lulusan **S1 Rekayasa Perangkat Lunak** dari **Telkom University Surabaya** (**I
   <br/>
   <sub>Didesain dengan dedikasi oleh <strong>Zidan Irfan Zaky (ZIDZAKY)</strong></sub>
 </div>
-
